@@ -131,11 +131,13 @@ h6 {
 
 /* btn  */
 
-.gradient-btn {
-  @apply bg-gradient-to-l from-[#aa1906] to-[#d74524] text-white py-3 px-6 rounded-[30px];
+.gradient-btn{
+  @apply bg-gradient-to-l from-[#aa1906] to-[#d74524] text-w-1 py-3 px-6 rounded-[30px];
 }
 
-
+.light-btn{
+  @apply bg-w-1 text-s-3 py-3 px-6 rounded-[30px];
+}
 
 
 /* css start */
@@ -209,3 +211,13 @@ h6 {
     @apply lg:px-[8px]
 }
  
+
+/*  */
+
+.img-style{
+  @apply rounded-3xl lg:w-full
+}
+
+.box-style{
+  @apply light-btn absolute bottom-[8px] inset-x-2 text-center font-semibold w-auto;
+}
