@@ -44,6 +44,9 @@ module.exports = {
             w: {
                 1: 'var(--color-w-1)',
             },
+            g : {
+                1: 'var(--color-g-1)',
+            },
         },
         fontFamily: {
             poppins: ['Poppins', 'sans-serif'],

@@ -18,6 +18,7 @@
   --color-s-4: #555555;
   --color-t-1: #ededed;
   --color-w-1: #ffffff;
+  --color-g-1: linear-gradient(to right, var(--color-p-1), var(--color-p-2));
 }
 
 html {
@@ -127,15 +128,49 @@ h6 {
 }
 /* basic css end  */
 
+
+/* btn  */
+
+.gradient-btn {
+  @apply bg-gradient-to-l from-[#aa1906] to-[#d74524] text-white py-3 px-6 rounded-[30px];
+}
+
+
+
+
 /* css start */
 
-/* 
+.social-media a{
+  @apply bg-w-1 h-[30px] w-[30px] flex items-center justify-center rounded-full;
+}
+.social-media a i{
+  @apply text-p-2;
+}
+
+.header-info ul li a i{
+  @apply text-p-2 mr-1.5
+}
+
+.header-info ul li a .fa-phone{
+  @apply text-[23px]
+}
+
+.header-info ul li a .fa-envelope{
+  @apply text-[21px]
+}
+
+/*  */
+
 .navbar-header {
   @apply md:pb-2
 }
 
 .navbar-brand {
   @apply p-0 mr-[130px] xl:mr-[50px];
+}
+
+.navbar-brand img{
+  @apply !max-w-[95px];
 }
 
 .navbar-nav > li > a {
@@ -147,7 +182,7 @@ h6 {
 }
 
 .navbar-nav {
-    margin-top: 6px;
+    margin-top: 24px;
 }
 
 .navbar-default {
@@ -156,16 +191,21 @@ h6 {
 }
 
 .navbar-default .navbar-nav > .active > a, .navbar-default .navbar-nav > .active > a:hover, .navbar-default .navbar-nav > .active > a:focus {
-    color: var(--color-w-1);
-    background-color: var(--color-p-1);
+    color: var(--color-p-1);
+    background-color: transparent;
 }
 
 .navbar-default .navbar-nav > li > a:hover, .navbar-default .navbar-nav > li > a:focus {
     color: var(--color-p-2);
 }
 
+.navbar-default .navbar-nav > li > a {
+  @apply text-s-3 !font-semibold
+}
+
 .nav > li > a {
     padding: 8px 15px;
     border-radius: 5px;
     @apply lg:px-[8px]
-} */
+}
+ 
