@@ -604,33 +604,41 @@ video {
   visibility: collapse;
 }
 
+.relative{
+  position: relative;
+}
+
+.z-50{
+  z-index: 50;
+}
+
 .mx-auto{
   margin-left: auto;
   margin-right: auto;
 }
 
-.mt-4{
-  margin-top: 1rem;
-}
-
-.mt-10{
-  margin-top: 2.5rem;
-}
-
-.mt-8{
-  margin-top: 2rem;
-}
-
-.mt-7{
-  margin-top: 1.75rem;
+.-mt-20{
+  margin-top: -5rem;
 }
 
 .mt-\[24px\]{
   margin-top: 24px;
 }
 
+.-mt-24{
+  margin-top: -6rem;
+}
+
 .flex{
   display: flex;
+}
+
+.grid{
+  display: grid;
+}
+
+.grid-cols-6{
+  grid-template-columns: repeat(6, minmax(0, 1fr));
 }
 
 .items-center{
@@ -645,21 +653,33 @@ video {
   gap: 0.25rem;
 }
 
+.gap-4{
+  gap: 1rem;
+}
+
 .gap-8{
   gap: 2rem;
+}
+
+.rounded-3xl{
+  border-radius: 1.5rem;
 }
 
 .\!bg-s-2{
   background-color: var(--color-s-2) !important;
 }
 
+.bg-w-1{
+  background-color: var(--color-w-1);
+}
+
+.p-4{
+  padding: 1rem;
+}
+
 .py-\[6px\]{
   padding-top: 6px;
   padding-bottom: 6px;
-}
-
-.text-center{
-  text-align: center;
 }
 
 .text-w-1{
@@ -822,8 +842,17 @@ h6 {
   padding-bottom: 0.75rem;
   padding-left: 1.5rem;
   padding-right: 1.5rem;
-  --tw-text-opacity: 1;
-  color: rgb(255 255 255 / var(--tw-text-opacity, 1));
+  color: var(--color-w-1);
+}
+
+.light-btn{
+  border-radius: 30px;
+  background-color: var(--color-w-1);
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+  color: var(--color-s-3);
 }
 
 /* css start */
@@ -939,4 +968,44 @@ h6 {
     padding-right: 8px;
   }
 }
- 
+
+/*  */
+
+.img-style{
+  border-radius: 1.5rem;
+}
+
+@media (max-width: 991px){
+  .img-style{
+    width: 100%;
+  }
+}
+
+.box-style{
+  position: absolute;
+  left: 0.5rem;
+  right: 0.5rem;
+  bottom: 8px;
+  width: auto;
+  text-align: center;
+  font-weight: 600;
+  border-radius: 30px;
+  background-color: var(--color-w-1);
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+  color: var(--color-s-3);
+}
+
+@media (max-width: 991px){
+  .lg\:grid-cols-3{
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 575px){
+  .sm\:grid-cols-1{
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+  }
+}
