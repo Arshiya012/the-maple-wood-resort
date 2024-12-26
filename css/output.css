@@ -604,6 +604,31 @@ video {
   visibility: collapse;
 }
 
+.mx-auto{
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.mt-4{
+  margin-top: 1rem;
+}
+
+.mt-10{
+  margin-top: 2.5rem;
+}
+
+.mt-8{
+  margin-top: 2rem;
+}
+
+.mt-7{
+  margin-top: 1.75rem;
+}
+
+.mt-\[24px\]{
+  margin-top: 24px;
+}
+
 .flex{
   display: flex;
 }
@@ -631,6 +656,10 @@ video {
 .py-\[6px\]{
   padding-top: 6px;
   padding-bottom: 6px;
+}
+
+.text-center{
+  text-align: center;
 }
 
 .text-w-1{
