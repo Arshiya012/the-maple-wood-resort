@@ -681,6 +681,10 @@ video {
   gap: 0.25rem;
 }
 
+.gap-10{
+  gap: 2.5rem;
+}
+
 .gap-2{
   gap: 0.5rem;
 }
@@ -815,7 +819,7 @@ button:focus {
 }
 
 a:hover {
-  color: var(--color-p-1);
+  color: var(--color-p-2);
 }
 
 img {
@@ -950,8 +954,8 @@ h6 {
 
 .gradient-btn:hover{
   background-image: linear-gradient(to left, var(--tw-gradient-stops));
-  --tw-gradient-from: #d74524 var(--tw-gradient-from-position);
-  --tw-gradient-to: rgb(215 69 36 / 0) var(--tw-gradient-to-position);
+  --tw-gradient-from: #8a1202 var(--tw-gradient-from-position);
+  --tw-gradient-to: rgb(138 18 2 / 0) var(--tw-gradient-to-position);
   --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
   --tw-gradient-to: #aa1906 var(--tw-gradient-to-position);
   color: var(--color-w-1);
@@ -1066,7 +1070,7 @@ h6 {
 }
 
 .navbar-default .navbar-nav > .active > a, .navbar-default .navbar-nav > .active > a:hover, .navbar-default .navbar-nav > .active > a:focus {
-  color: var(--color-p-1);
+  color: var(--color-p-2);
   background-color: transparent;
 }
 
@@ -1339,9 +1343,21 @@ h6 {
   color: var(--color-w-1);
 }
 
-@media (max-width: 991px){
+@media (max-width: 575px){
   .footer-link h3{
-    margin-top: 1.5rem;
+    margin-bottom: 0.75rem;
+  }
+}
+
+.footer-info-list li{
+  display: flex;
+  align-items: flex-start;
+  gap: 0.25rem;
+}
+
+@media (max-width: 575px){
+  .footer-info-list li{
+    justify-content: center;
   }
 }
 

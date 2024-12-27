@@ -72,7 +72,7 @@ button:focus {
 }
 
 a:hover {
-  color: var(--color-p-1);
+  color: var(--color-p-2);
 }
 
 img {
@@ -139,7 +139,7 @@ h6 {
 }
 
 .gradient-btn:hover{
-  @apply bg-gradient-to-l from-[#d74524] to-[#aa1906] text-w-1;
+  @apply bg-gradient-to-l from-[#8a1202] to-[#aa1906] text-w-1;
 }
 
 .light-btn{
@@ -204,7 +204,7 @@ h6 {
 }
 
 .navbar-default .navbar-nav > .active > a, .navbar-default .navbar-nav > .active > a:hover, .navbar-default .navbar-nav > .active > a:focus {
-    color: var(--color-p-1);
+    color: var(--color-p-2);
     background-color: transparent;
 }
 
@@ -308,7 +308,11 @@ h6 {
 }
 
 .footer-link h3{
-  @apply text-w-1 mb-6 lg:mt-6
+  @apply text-w-1 mb-6 sm:mb-3
+}
+
+.footer-info-list li {
+  @apply flex items-start gap-1 sm:justify-center;
 }
 
 .footer-info li i{
