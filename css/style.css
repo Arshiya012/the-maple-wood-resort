@@ -270,6 +270,23 @@ h6 {
  @apply lg:pb-16 lg:!rounded-3xl
 }
 
+/*  */
+
+.room-sec{
+  @apply pb-[87px] xl:pb-[77px] lg:pb-[60px] md:pb-[40px];
+}
+
+.room-img{
+  @apply rounded-3xl sm:w-full
+}
+
+.room-text{
+  @apply absolute bottom-1 md:bottom-[0px] inset-x-2 flex justify-center;
+}
+
+.room-text h3{
+  @apply !text-w-1  md:!mb-3 sm:text-[16px]
+}
 
 @media (max-width: 999px) {
   br {
