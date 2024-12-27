@@ -18,7 +18,12 @@
   --color-s-4: #555555;
   --color-t-1: #ededed;
   --color-w-1: #ffffff;
-  --color-g-1: linear-gradient(to right, var(--color-p-1), var(--color-p-2));
+  --color-g-1: 
+}
+
+.gradient-bg
+{
+  background: linear-gradient(to right, var(--color-p-1), var(--color-p-2));
 }
 
 html {
@@ -186,16 +191,20 @@ h6 {
   @apply !max-w-[95px] md:!max-w-[68px];
 }
 
-.navbar-nav > li > a {
-  @apply text-md xl:text-sm lg:text-xs md:!text-sm;
+.navbar-nav {
+  @apply md:text-center flex items-center md:flex-col md:bg-t-1 py-5 mt-2 md:mt-5;
 }
 
 .navbar {
   @apply my-[15px];
 }
 
-.navbar-nav {
-    margin-top: 24px;
+.dropdown-menu {
+  @apply md:text-center
+}
+
+.navbar-default .navbar-nav .open .dropdown-menu > li > a {
+  @apply text-s-1
 }
 
 .navbar-default {
@@ -217,15 +226,22 @@ h6 {
 }
 
 .navbar-default .navbar-nav > li > a {
-  @apply text-s-3 !font-semibold
+  padding: 8px 15px;
+  border-radius: 5px;
+  @apply text-s-3 !font-semibold text-md xl:text-sm lg:text-xs md:!text-sm md:text-center lg:px-[8px]
 }
 
-.nav > li > a {
-    padding: 8px 15px;
-    border-radius: 5px;
-    @apply lg:px-[8px]
+.navbar-nav > li:last-child > a {
+  @apply gradient-btn !text-w-1;
 }
- 
+
+.navbar-toggle {
+  @apply gradient-bg
+}
+
+.navbar-default .navbar-toggle .icon-bar {
+  @apply bg-w-1
+}
 
 /*  */
 
