@@ -842,11 +842,18 @@ h2{
   font-size: 36px;
 }
 
+@media (max-width: 1199px){
+  h1,
+h2{
+    font-size: 30px;
+  }
+}
+
 @media (max-width: 767px){
   h1,
 h2{
     margin-bottom: 0.75rem;
-    font-size: 30px;
+    font-size: 28px;
   }
 }
 
@@ -1151,13 +1158,35 @@ h6 {
 }
 
 .resort-sec .left-sec{
-  padding-top: 10rem;
-  padding-bottom: 10rem;
+  padding-top: 10rem !important;
+  padding-bottom: 10rem !important;
+}
+
+@media (max-width: 1399px){
+  .resort-sec .left-sec{
+    padding-top: 6rem !important;
+    padding-bottom: 6rem !important;
+  }
+}
+
+@media (max-width: 1199px){
+  .resort-sec .left-sec{
+    padding-top: 2.5rem !important;
+    padding-bottom: 2.5rem !important;
+  }
 }
 
 @media (max-width: 991px){
   .resort-sec .left-sec{
+    padding-top: 5rem !important;
+    padding-bottom: 4rem !important;
     text-align: center;
+  }
+}
+
+@media (max-width: 767px){
+  .resort-sec .left-sec{
+    padding-bottom: 2.5rem !important;
   }
 }
 
@@ -1168,6 +1197,13 @@ h6 {
 .resort-sec .left-sec p{
   padding-bottom: 2rem;
   color: var(--color-w-1) !important;
+}
+
+@media (max-width: 991px){
+  .right-sec img{
+    border-radius: 1.5rem !important;
+    padding-bottom: 4rem;
+  }
 }
 
 @media (max-width: 999px) {
@@ -1189,10 +1225,6 @@ h6 {
 @media (max-width: 991px){
   .lg\:col-span-12{
     grid-column: span 12 / span 12;
-  }
-
-  .lg\:block{
-    display: block;
   }
 
   .lg\:\!block{

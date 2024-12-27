@@ -111,7 +111,7 @@ h6 {
 
 h1,
 h2 {
-  @apply text-[36px] sm:text-[24px] md:text-[30px] md:mb-3
+  @apply text-[36px] xl:text-[30px] md:text-[28px] sm:text-[24px] md:mb-3
 }
 
 h3 {
@@ -255,7 +255,7 @@ h6 {
 }
 
 .resort-sec .left-sec{
-  @apply py-40 lg:text-center
+  @apply !py-40 2xl:!py-24 xl:!py-10 lg:!pt-20 lg:!pb-16 md:!pb-10 lg:text-center
 }
 
 .resort-sec .left-sec h2{
@@ -264,6 +264,10 @@ h6 {
 
 .resort-sec .left-sec p{
   @apply !text-w-1 pb-8
+}
+
+.right-sec img{
+ @apply lg:pb-16 lg:!rounded-3xl
 }
 
 
