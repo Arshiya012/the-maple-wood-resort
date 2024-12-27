@@ -278,6 +278,18 @@ h6 {
 
 /*  */
 
+.service-img {
+  @apply rounded-t-3xl overflow-hidden;
+}
+
+.service-box img {
+  transition: all 0.3s ease-in-out;
+}
+
+.service-box img:hover {
+  transform: scale(1.1);
+}
+
 .services-hed p{
   @apply w-[670px] mx-auto md:w-full;
 }

@@ -1294,6 +1294,20 @@ h6 {
 
 /*  */
 
+.service-img{
+  overflow: hidden;
+  border-top-left-radius: 1.5rem;
+  border-top-right-radius: 1.5rem;
+}
+
+.service-box img {
+  transition: all 0.3s ease-in-out;
+}
+
+.service-box img:hover {
+  transform: scale(1.1);
+}
+
 .services-hed p{
   margin-left: auto;
   margin-right: auto;
