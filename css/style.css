@@ -321,7 +321,12 @@ h6 {
 }
 
 .room-text{
-  @apply absolute bottom-1 md:bottom-[0px] inset-x-2 flex justify-center;
+  @apply absolute bottom-0 flex justify-center h-32 items-end w-full rounded-3xl;
+  background: linear-gradient(to top, rgba(0,0,0,0.9), rgba(0,0,0,0.0));
+}
+
+.room-grid a:hover .room-text {
+  background: linear-gradient(to top, rgba(170,25,6, 0.7), rgba(170,25,6,0));
 }
 
 .room-text h3{
