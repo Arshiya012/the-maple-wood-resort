@@ -251,11 +251,11 @@ h6 {
 /*  */
 
 .main-sec-box {
-  @apply lg:bg-none;
+  @apply lg:!bg-none;
 }
 
 .resort-sec .left-sec{
-  @apply py-40
+  @apply py-40 lg:text-center
 }
 
 .resort-sec .left-sec h2{
