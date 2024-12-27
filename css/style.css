@@ -262,8 +262,12 @@ h6 {
   @apply rounded-3xl lg:w-full;
 }
 
-.box-style{
+.box-style span{
   @apply light-btn absolute bottom-[8px] inset-x-2 text-center font-semibold w-auto;
+}
+
+.box-style:hover span{
+  @apply bg-gradient-to-l from-[#aa1906] to-[#8a1202] text-w-1;
 }
 
 /*  */

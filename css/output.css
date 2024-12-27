@@ -1225,7 +1225,7 @@ h6 {
   }
 }
 
-.box-style{
+.box-style span{
   position: absolute;
   left: 0.5rem;
   right: 0.5rem;
@@ -1242,7 +1242,16 @@ h6 {
   color: var(--color-s-3);
 }
 
-.box-style:hover{
+.box-style span:hover{
+  background-image: linear-gradient(to left, var(--tw-gradient-stops));
+  --tw-gradient-from: #aa1906 var(--tw-gradient-from-position);
+  --tw-gradient-to: rgb(170 25 6 / 0) var(--tw-gradient-to-position);
+  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
+  --tw-gradient-to: #8a1202 var(--tw-gradient-to-position);
+  color: var(--color-w-1);
+}
+
+.box-style:hover span{
   background-image: linear-gradient(to left, var(--tw-gradient-stops));
   --tw-gradient-from: #aa1906 var(--tw-gradient-from-position);
   --tw-gradient-to: rgb(170 25 6 / 0) var(--tw-gradient-to-position);
