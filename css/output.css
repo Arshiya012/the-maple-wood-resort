@@ -570,21 +570,21 @@ video {
   }
 }
 
-@media (min-width: 750px){
+@media (min-width: 767px){
   .container{
-    max-width: 750px;
+    max-width: 767px;
   }
 }
 
-@media (min-width: 970px){
+@media (min-width: 991px){
   .container{
-    max-width: 970px;
+    max-width: 991px;
   }
 }
 
-@media (min-width: 1170px){
+@media (min-width: 1199px){
   .container{
-    max-width: 1170px;
+    max-width: 1199px;
   }
 }
 
@@ -643,6 +643,10 @@ video {
 
 .mt-3{
   margin-top: 0.75rem;
+}
+
+.inline-block{
+  display: inline-block;
 }
 
 .flex{
@@ -1578,10 +1582,6 @@ h6 {
 @media (max-width: 575px){
   .sm\:grid-cols-1{
     grid-template-columns: repeat(1, minmax(0, 1fr));
-  }
-
-  .sm\:grid-cols-2{
-    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .sm\:justify-center{
