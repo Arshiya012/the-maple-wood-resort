@@ -709,6 +709,18 @@ video {
   border-radius: 1.5rem;
 }
 
+.border-t{
+  border-top-width: 1px;
+}
+
+.border-solid{
+  border-style: solid;
+}
+
+.border-t-1{
+  border-color: var(--color-t-1);
+}
+
 .\!bg-s-2{
   background-color: var(--color-s-2) !important;
 }
@@ -739,8 +751,16 @@ video {
   text-align: center;
 }
 
+.text-p-2{
+  color: var(--color-p-2);
+}
+
 .text-w-1{
   color: var(--color-w-1);
+}
+
+.opacity-\[0\.4\]{
+  opacity: 0.4;
 }
 
 /* font-family: "Poppins", sans-serif; */
@@ -1390,10 +1410,21 @@ h6 {
   color: var(--color-p-1) !important;
 }
 
+.footer-copy{
+  padding-top: 1.5rem !important;
+  padding-bottom: 1.5rem !important;
+  text-align: center;
+  color: var(--color-w-1) !important;
+}
+
 @media (max-width: 999px) {
   br {
     display: none;
   }
+}
+
+.hover\:underline:hover{
+  text-decoration-line: underline;
 }
 
 @media (max-width: 1199px){
