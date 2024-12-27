@@ -159,10 +159,14 @@ h6 {
 /* css start */
 
 .social-media a{
-  @apply bg-w-1 h-[30px] w-[30px] md:h-[22px] md:w-[22px] flex items-center justify-center rounded-full;
+  @apply bg-w-1 h-[30px] w-[30px] flex items-center justify-center rounded-full;
 }
 .social-media a i{
-  @apply text-p-2 md:text-[12px];
+  @apply text-p-2;
+}
+
+.header-info ul li span{
+  @apply sm:hidden;
 }
 
 .header-info ul li a i{
@@ -170,11 +174,11 @@ h6 {
 }
 
 .header-info ul li a .fa-phone{
-  @apply text-[23px] md:text-[16px]
+  @apply text-[23px]
 }
 
 .header-info ul li a .fa-envelope{
-  @apply text-[21px] md:text-[14px]
+  @apply text-[21px]
 }
 
 /*  */

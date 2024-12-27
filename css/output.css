@@ -1015,20 +1015,13 @@ h6 {
   background-color: var(--color-w-1);
 }
 
-@media (max-width: 767px){
-  .social-media a{
-    height: 22px;
-    width: 22px;
-  }
-}
-
 .social-media a i{
   color: var(--color-p-2);
 }
 
-@media (max-width: 767px){
-  .social-media a i{
-    font-size: 12px;
+@media (max-width: 575px){
+  .header-info ul li span{
+    display: none;
   }
 }
 
@@ -1041,20 +1034,8 @@ h6 {
   font-size: 23px;
 }
 
-@media (max-width: 767px){
-  .header-info ul li a .fa-phone{
-    font-size: 16px;
-  }
-}
-
 .header-info ul li a .fa-envelope{
   font-size: 21px;
-}
-
-@media (max-width: 767px){
-  .header-info ul li a .fa-envelope{
-    font-size: 14px;
-  }
 }
 
 /*  */
@@ -1557,29 +1538,12 @@ h6 {
 }
 
 @media (max-width: 575px){
-  .sm\:my-3{
-    margin-top: 0.75rem;
-    margin-bottom: 0.75rem;
-  }
-
-  .sm\:mb-3{
-    margin-bottom: 0.75rem;
-  }
-
-  .sm\:block{
-    display: block;
-  }
-
   .sm\:grid-cols-1{
     grid-template-columns: repeat(1, minmax(0, 1fr));
   }
 
   .sm\:grid-cols-2{
     grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .sm\:\!flex-col{
-    flex-direction: column !important;
   }
 
   .sm\:justify-center{
