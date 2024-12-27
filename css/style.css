@@ -376,6 +376,10 @@ h6 {
   @apply text-center !py-6 !text-w-1;
 }
 
+.footer-newsletter input::placeholder {
+  @apply text-w-1
+}
+
 @media (max-width: 999px) {
   br {
     display: none;

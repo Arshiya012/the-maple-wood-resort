@@ -604,8 +604,20 @@ video {
   visibility: collapse;
 }
 
+.absolute{
+  position: absolute;
+}
+
 .relative{
   position: relative;
+}
+
+.right-4{
+  right: 1rem;
+}
+
+.top-\[7px\]{
+  top: 7px;
 }
 
 .col-span-4{
@@ -643,6 +655,10 @@ video {
 
 .hidden{
   display: none;
+}
+
+.w-8{
+  width: 2rem;
 }
 
 .w-full{
@@ -1493,6 +1509,14 @@ h6 {
   padding-bottom: 1.5rem !important;
   text-align: center;
   color: var(--color-w-1) !important;
+}
+
+.footer-newsletter input::-moz-placeholder{
+  color: var(--color-w-1);
+}
+
+.footer-newsletter input::placeholder{
+  color: var(--color-w-1);
 }
 
 @media (max-width: 999px) {
