@@ -637,8 +637,16 @@ video {
   display: grid;
 }
 
+.hidden{
+  display: none;
+}
+
 .grid-cols-12{
   grid-template-columns: repeat(12, minmax(0, 1fr));
+}
+
+.grid-cols-2{
+  grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
 .grid-cols-4{
@@ -675,6 +683,10 @@ video {
 
 .\!bg-s-2{
   background-color: var(--color-s-2) !important;
+}
+
+.bg-p-2{
+  background-color: var(--color-p-2);
 }
 
 .bg-t-1{
@@ -908,6 +920,7 @@ h6 {
   padding-bottom: 0.75rem;
   padding-left: 1.25rem;
   padding-right: 1.25rem;
+  font-weight: 600;
   color: var(--color-s-3);
 }
 
@@ -1074,13 +1087,13 @@ h6 {
   bottom: 8px;
   width: auto;
   text-align: center;
-  font-weight: 600;
   border-radius: 30px;
   background-color: var(--color-w-1);
   padding-top: 0.75rem;
   padding-bottom: 0.75rem;
   padding-left: 1.25rem;
   padding-right: 1.25rem;
+  font-weight: 600;
   color: var(--color-s-3);
 }
 
@@ -1125,6 +1138,34 @@ h6 {
   margin-bottom: 0px;
 }
 
+/*  */
+
+@media (max-width: 991px){
+  .main-sec-box{
+    background-image: none;
+  }
+}
+
+.resort-sec .left-sec{
+  padding-top: 10rem;
+  padding-bottom: 10rem;
+}
+
+.resort-sec .left-sec h2{
+  color: var(--color-w-1) !important;
+}
+
+.resort-sec .left-sec p{
+  padding-bottom: 2rem;
+  color: var(--color-w-1) !important;
+}
+
+@media (max-width: 999px) {
+  br {
+    display: none;
+  }
+}
+
 @media (max-width: 1199px){
   .xl\:col-span-5{
     grid-column: span 5 / span 5;
@@ -1140,8 +1181,16 @@ h6 {
     grid-column: span 12 / span 12;
   }
 
+  .lg\:block{
+    display: block;
+  }
+
   .lg\:grid-cols-2{
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .lg\:\!bg-none{
+    background-image: none !important;
   }
 
   .lg\:text-center{

@@ -139,7 +139,7 @@ h6 {
 }
 
 .light-btn{
-  @apply bg-w-1 text-s-3 py-3 px-5 rounded-[30px];
+  @apply bg-w-1 text-s-3 py-3 px-5 rounded-[30px] font-semibold;
 }
 
 
@@ -238,7 +238,6 @@ h6 {
 
 /*  */
 
-
 .services-hed p{
   @apply w-[670px] mx-auto md:w-full;
 }
@@ -247,4 +246,29 @@ h6 {
 }
 .services-details h3{
   @apply mb-0;
+}
+
+/*  */
+
+.main-sec-box {
+  @apply lg:bg-none;
+}
+
+.resort-sec .left-sec{
+  @apply py-40
+}
+
+.resort-sec .left-sec h2{
+  @apply !text-w-1
+}
+
+.resort-sec .left-sec p{
+  @apply !text-w-1 pb-8
+}
+
+
+@media (max-width: 999px) {
+  br {
+    display: none;
+  }
 }
