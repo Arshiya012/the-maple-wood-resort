@@ -249,6 +249,10 @@ h6 {
 
 /*  */
 
+.pogoSlider {
+  padding-bottom: 36% !important;
+}
+
 .hero-bottom-sec{
   @apply grid grid-cols-6 lg:grid-cols-3 sm:grid-cols-2 gap-4 rounded-3xl relative z-50 bg-w-1 p-4 -mt-24 sm:-mt-8 lg:-mt-11;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);

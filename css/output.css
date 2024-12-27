@@ -1181,6 +1181,10 @@ h6 {
 
 /*  */
 
+.pogoSlider {
+  padding-bottom: 36% !important;
+}
+
 .hero-bottom-sec{
   position: relative;
   z-index: 50;
