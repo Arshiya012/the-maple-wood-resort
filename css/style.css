@@ -223,7 +223,7 @@ h6 {
 }
 
 .img-style{
-  @apply rounded-3xl lg:w-full
+  @apply rounded-3xl lg:w-full;
 }
 
 .box-style{
@@ -233,5 +233,18 @@ h6 {
 /*  */
 
 .welcome-sec p{
- @apply pb-5
+ @apply pb-6 sm:pb-4;
+}
+
+/*  */
+
+
+.services-hed p{
+  @apply w-[670px] mx-auto md:w-full;
+}
+.services-details .services-img{
+  @apply rounded-t-3xl lg:w-full;
+}
+.services-details h3{
+  @apply mb-0;
 }
