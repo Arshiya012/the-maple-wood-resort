@@ -811,6 +811,7 @@ html {
   color: var(--color-s-4);
   font-family: "Poppins", sans-serif;
   font-weight: normal;
+  scroll-behavior: smooth;
 }
 
 * {
@@ -820,13 +821,13 @@ html {
 }
 
 ::-moz-selection {
-  background-color: var(--color-t-1);
-  color: var(--color-white);
+  background-color: var(--color-s-4);
+  color: var(--color-w-1);
 }
 
 ::selection {
-  background-color: var(--color-t-1);
-  color: var(--color-white);
+  background-color: var(--color-s-4);
+  color: var(--color-w-1);
 }
 
 /* ppppppppppp  */
@@ -936,7 +937,7 @@ h2{
 }
 
 h3 {
-  font-size: 20px;
+  font-size: 16px;
 }
 
 h4 {
@@ -990,6 +991,7 @@ h6 {
   padding-bottom: 0.75rem;
   padding-left: 1.25rem;
   padding-right: 1.25rem;
+  font-family: Poppins, sans-serif;
   font-weight: 600;
   color: var(--color-w-1);
 }
@@ -1010,6 +1012,7 @@ h6 {
   padding-bottom: 0.75rem;
   padding-left: 1.25rem;
   padding-right: 1.25rem;
+  font-family: Poppins, sans-serif;
   font-weight: 600;
   color: var(--color-s-3);
 }
@@ -1093,6 +1096,7 @@ h6 {
   align-items: center;
   padding-top: 1.25rem;
   padding-bottom: 1.25rem;
+  font-family: Poppins, sans-serif;
 }
 
 @media (max-width: 767px){
@@ -1177,6 +1181,7 @@ h6 {
   padding-bottom: 0.75rem;
   padding-left: 1.25rem;
   padding-right: 1.25rem;
+  font-family: Poppins, sans-serif;
   font-weight: 600;
   color: var(--color-w-1);
 }
@@ -1258,6 +1263,7 @@ h6 {
   padding-bottom: 0.75rem;
   padding-left: 1.25rem;
   padding-right: 1.25rem;
+  font-family: Poppins, sans-serif;
   font-weight: 600;
   color: var(--color-s-3);
 }
@@ -1269,6 +1275,12 @@ h6 {
   --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
   --tw-gradient-to: #8a1202 var(--tw-gradient-to-position);
   color: var(--color-w-1);
+}
+
+@media (max-width: 575px){
+  .box-style span{
+    padding: 0.5rem;
+  }
 }
 
 .box-style:hover span{

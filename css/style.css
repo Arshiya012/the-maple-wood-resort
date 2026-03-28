@@ -34,6 +34,7 @@ html {
   color: var(--color-s-4);
   font-family: "Poppins", sans-serif;
   font-weight: normal;
+  scroll-behavior: smooth;
 }
 
 * {
@@ -43,8 +44,8 @@ html {
 }
 
 ::selection {
-  background-color: var(--color-t-1);
-  color: var(--color-white);
+  background-color: var(--color-s-4);
+  color: var(--color-w-1);
 }
 
 /* ppppppppppp  */
@@ -120,7 +121,7 @@ h2 {
 }
 
 h3 {
-  font-size: 20px;
+  font-size: 16px;
 }
 
 h4 {
@@ -140,7 +141,7 @@ h6 {
 
 /* btn  */
 .gradient-btn{
-  @apply bg-gradient-to-l from-[#aa1906] to-[#d74524] text-w-1 py-3 px-5 rounded-[30px] font-semibold;
+  @apply bg-gradient-to-l from-[#aa1906] to-[#d74524] text-w-1 py-3 px-5 rounded-[30px] font-semibold font-poppins;
 }
 
 .gradient-btn:hover{
@@ -148,7 +149,7 @@ h6 {
 }
 
 .light-btn{
-  @apply bg-w-1 text-s-3 py-3 px-5 rounded-[30px] font-semibold;
+  @apply bg-w-1 text-s-3 py-3 px-5 rounded-[30px] font-semibold font-poppins;
 }
 
 .light-btn:hover{
@@ -196,7 +197,7 @@ h6 {
 }
 
 .navbar-nav {
-  @apply md:text-center flex items-center md:flex-col md:bg-t-1 py-5 mt-2 md:mt-5;
+  @apply md:text-center flex items-center md:flex-col md:bg-t-1 py-5 mt-2 md:mt-5 font-poppins;
 }
 
 .navbar {
@@ -263,7 +264,7 @@ h6 {
 }
 
 .box-style span{
-  @apply light-btn absolute bottom-[8px] inset-x-2 text-center font-semibold w-auto;
+  @apply light-btn absolute bottom-[8px] inset-x-2 text-center font-semibold w-auto font-poppins sm:p-2;
 }
 
 .box-style:hover span{
